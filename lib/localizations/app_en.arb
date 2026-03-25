@@ -1,0 +1,24 @@
+{
+  "@@locale": "en",
+  "appTitle": "Flutter Demo",
+  "homeTitle": "Products",
+  "detailsTitle": "Product Details",
+  "profileTitle": "Profile",
+  "switchLocale": "Switch to Russian",
+  "saveToken": "Save Token",
+  "readToken": "Read Token",
+  "tokenSaved": "Token saved!",
+  "tokenNotFound": "No token found",
+  "tokenLabel": "Token",
+  "noToken": "No token saved",
+  "itemId": "ID: {id}",
+  "@itemId": {
+    "placeholders": {
+      "id": { "type": "String" }
+    }
+  },
+  "itemPrice": "Price",
+  "itemDate": "Created",
+  "goToProfile": "Go to Profile",
+  "backToHome": "Back to Home"
+}

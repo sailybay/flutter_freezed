@@ -1,0 +1,24 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Flutter Демо",
+  "homeTitle": "Товары",
+  "detailsTitle": "Детали товара",
+  "profileTitle": "Профиль",
+  "switchLocale": "Переключить на английский",
+  "saveToken": "Сохранить токен",
+  "readToken": "Читать токен",
+  "tokenSaved": "Токен сохранён!",
+  "tokenNotFound": "Токен не найден",
+  "tokenLabel": "Токен",
+  "noToken": "Токен не сохранён",
+  "itemId": "ID: {id}",
+  "@itemId": {
+    "placeholders": {
+      "id": { "type": "String" }
+    }
+  },
+  "itemPrice": "Цена",
+  "itemDate": "Создан",
+  "goToProfile": "Перейти в профиль",
+  "backToHome": "На главную"
+}
